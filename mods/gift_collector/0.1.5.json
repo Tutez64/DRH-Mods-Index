@@ -1,0 +1,17 @@
+{
+  "id": "gift_collector",
+  "name": "Gift Collector",
+  "version": "0.1.5",
+  "author": "XξИӦĜεй三尺Šĭ乌",
+  "description": "Automatically accepts selected gifts when space is available and sends gifts to friends.",
+  "longDescription": "## Features\n\n- Automatically sends gifts of the selected type to eligible friends whenever updated gift data is received from the server.\n- Automatically accepts selected gifts when sufficient inventory space is available.\n- Checks inventory limits before accepting gifts.\n- Optionally hides the gift notification from the town screen.\n- Avoids accepting gifts when the corresponding inventory is full.",
+  "api": "1.5",
+  "drh": "19",
+  "uses": [
+    "extends"
+  ],
+  "url": "https://github.com/Xenogenersis/DRH-Mod-Gift-Collector/releases/download/v0.1.5/gift_collector-0.1.5.zip",
+  "size": 16587,
+  "sha256": "9a2a8c7181e7fcdc44452aaa70a52ac217d5d57af389fcff1c1ed77ef1add9f4",
+  "source": "https://github.com/Xenogenersis/DRH-Mod-Gift-Collector"
+}
