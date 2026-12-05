@@ -1,0 +1,17 @@
+{
+  "id": "mod_settings_organizer",
+  "name": "Mod Settings Organizer",
+  "version": "1.0.0",
+  "author": "RB7",
+  "description": "The MODS settings page sorted A-Z or Z-A, favorites on top, each mod's options folded under its name.",
+  "longDescription": "The MODS page of the settings, tidy: a sort line on top, then every mod under its name, as big as the tabs' names, its options folded until you want them.\n\n- Click a mod's name (or press select on a controller) to show its options, and again to hide them. The arrow on the right shows which: down when folded, up when open.\n- Click the star before a name to make it a favorite (the star fills in): favorites stay on top.\n- The first line sorts the rest: click **SORT A-Z** (arrow down) for **SORT Z-A** (arrow up) and back. Your choice and favorites are remembered.\n- The scroll bar fits what is shown: no scrolling into empty space, and no bar when everything fits.\n- Long names go on a second line instead of being cut.\n- Works for every mod you install, with nothing to set up.\n- What you open stays open while the settings are up, also when you switch tabs; the page starts folded the next time.\n- On a controller: up and down go through the sort line, the names and the open options; left from a name goes to its star.\n- The other tabs (Graphics, Audio, Controls...) are left as they are.",
+  "api": "1.6",
+  "drh": "19",
+  "uses": [
+    "extends"
+  ],
+  "url": "https://github.com/Ricardo-Bertolotti/DRH-Mod-Mod-Settings-Organizer/releases/download/v1.0.0/mod_settings_organizer-1.0.0.zip",
+  "size": 26749,
+  "sha256": "43ca346119d8c33fca9acaa7e363c7c64cddde08a67618d01d88752c7ffc2374",
+  "source": "https://github.com/Ricardo-Bertolotti/DRH-Mod-Mod-Settings-Organizer"
+}
