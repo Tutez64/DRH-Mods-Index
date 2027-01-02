@@ -1,0 +1,17 @@
+{
+  "id": "town_and_map_quick_navigation",
+  "name": "Town and Map Quick Navigation",
+  "version": "1.1.0",
+  "author": "RB7",
+  "description": "In town, your move keys switch screens, turn World Map pages and pick dungeons. The World Map opens faster.",
+  "longDescription": "In town, your Move keys (the arrows and WASD by default) switch screens in the order of the buildings: Tavern, Training, Shop, Coliseum (once it is open), Storage, and around again. Right or up goes to the next one, left or down to the previous one. On the World Map they turn the map's pages instead, at once, without waiting for the map to slide.\n\nOn the World Map, hold one more key to get there faster.\n\n- **Ctrl** with right or up goes straight to the last map, and with left or down to the first one.\n- **Shift** with right or up picks the next dungeon, and with left or down the previous one, on to the next map when this one has no more. Keep the keys down to go through all of them. Enter opens the picked dungeon.\n\nThe World Map also gets a double arrow beside each of its arrows, to go straight to the first or the last map with the mouse. It opens faster too, most of all with many friends.\n\n- Uses your own Move keys from CONTROLS, so it follows your bindings.\n- Does nothing while you type in the chat or a window is open, and nothing changes in dungeons.\n- Opens each screen the same way as its building's button.\n- **Remember map page** (off at first) opens the World Map on the page you last looked at, not on the newest one.\n- **Instant map pages** (on at first) turns pages without the slide, with your keys and with the arrows. Turn it off to have the slide back.\n- Both are under SETTINGS, MODS.\n\nWorks alone, and together with Town Top Menu Improve (which had this feature before 2.0.0).",
+  "api": "1.9",
+  "drh": "22",
+  "uses": [
+    "extends"
+  ],
+  "url": "https://github.com/Ricardo-Bertolotti/DRH-Mod-Town-And-Map-Quick-Navigation/releases/download/v1.1.0/town_and_map_quick_navigation-1.1.0.zip",
+  "size": 24174,
+  "sha256": "c3cab39d7836cc4f545bf3f903648c4df100c4e4e0c6792ca0c30906f4a055cf",
+  "source": "https://github.com/Ricardo-Bertolotti/DRH-Mod-Town-And-Map-Quick-Navigation"
+}
